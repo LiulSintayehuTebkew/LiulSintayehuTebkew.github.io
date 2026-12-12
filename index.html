@@ -86,24 +86,14 @@ permalink: /
 <section class="container section">
   <header class="section-head reveal">
     <div>
-      <p class="section-kicker">Explore by category</p>
-      <h2 class="section-title">Browse the work</h2>
-    </div>
-    <p class="section-lead">Find projects and write-ups by the security domain they belong to.</p>
-  </header>
-  <div class="reveal">{% include category-grid.html %}</div>
-</section>
-
-<section class="container section">
-  <header class="section-head reveal">
-    <div>
       <p class="section-kicker">Recent work</p>
-      <h2 class="section-title">Latest projects</h2>
+      <h2 class="section-title">Latest cybersecurity projects</h2>
     </div>
-    <a class="card-link" href="{{ '/projects/' | relative_url }}">Browse categories →</a>
+    <a class="card-link" href="{{ '/projects/' | relative_url }}">View all projects →</a>
   </header>
   <div class="grid work-grid">
-    {% for post in site.posts limit: 3 %}
+    {% assign cyber_posts = site.posts | where_exp: "p", "p.categories contains 'cybersecurity'" %}
+    {% for post in cyber_posts limit: 3 %}
       <div class="reveal">{% include card.html item=post %}</div>
     {% endfor %}
   </div>
