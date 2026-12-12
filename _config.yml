@@ -19,14 +19,6 @@ portfolio_categories:
     name: Cybersecurity
     icon: CS
     description: Security projects, labs, monitoring, and investigation write-ups.
-  - slug: salesforce
-    name: Salesforce
-    icon: SF
-    description: End-to-end Salesforce implementations, custom apps, automation, and platform projects.
-  - slug: data-analysis
-    name: Data Analysis
-    icon: DA
-    description: End-to-end data analytics projects in Excel, SQL, Python, and Power BI.
 
 collections:
   tabs:

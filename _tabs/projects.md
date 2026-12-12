@@ -10,7 +10,7 @@ shell: false
   <header class="page-head">
     <p class="eyebrow">TECHNICAL PORTFOLIO</p>
     <h1>Projects</h1>
-    <p>Hands-on work across security, Salesforce, and data analysis. Choose a category to explore the documented work.</p>
+    <p>Hands-on cybersecurity work, labs, and investigations. Explore the documented work below.</p>
   </header>
 
   <div class="reveal">{% include category-tabs.html %}</div>

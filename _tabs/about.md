@@ -14,6 +14,7 @@ shell: false
       <h1>About</h1>
       <p class="about-statement">Building practical security skills through research and hands-on projects.</p>
       <p class="lede about-lede">I'm Liul Sintayehu Tebkew, a CyberMACS master's student with a Computer Science background, focused on security operations, threat detection, network security, and cryptography.</p>
+      <p><span class="chip">🏅 Gold Medalist · BSc Computer Science, ranked 1st in class (GPA 3.97/4.00)</span></p>
     </div>
 
     <aside class="about-portrait reveal" aria-label="Profile snapshot">
@@ -23,8 +24,8 @@ shell: false
         <span>Cybersecurity master's student &amp; researcher</span>
       </div>
       <ul class="portrait-list">
-        <li>BSc in Computer Science</li>
-        <li>CyberMACS master's student</li>
+        <li>Gold Medalist, BSc Computer Science (1st in class)</li>
+        <li>CyberMACS: Kadir Has (Istanbul) &rarr; UKIM-FINKI (Skopje)</li>
         <li>Based in Skopje, North Macedonia</li>
       </ul>
     </aside>
@@ -38,15 +39,15 @@ shell: false
 
     <div class="background-grid">
       <div class="prose reveal">
-        I studied **Computer Science at Arba Minch University Institute of Technology, Ethiopia**, finishing first in my class in 2023 with a **3.97/4.00 GPA** and earning the university's gold medal.
+        I studied **Computer Science at Arba Minch University, Arba Minch Institute of Technology (Ethiopia)**, graduating in 2023. I finished **first in my class with a 3.97/4.00 GPA** and was awarded the **university's Gold Medal** for academic excellence — an achievement that reflects the discipline and curiosity I bring to my work.
 
-        I am now pursuing the **Erasmus Mundus Joint Master’s in Applied Cybersecurity (CyberMACS)**. My studies have taken me from **Kadir Has University in Istanbul** to **Ss. Cyril and Methodius University (UKIM) in Skopje**, where I am developing a deeper foundation in cybersecurity, cryptography, and privacy.
+        I am now pursuing the **Erasmus Mundus Joint Master’s in Applied Cybersecurity (CyberMACS)**. My studies have taken me across three universities in sequence: **Arba Minch University (Ethiopia)** for my BSc, then **Kadir Has University in Istanbul, Türkiye**, and currently **Ss. Cyril and Methodius University (UKIM), Faculty of Computer Science &amp; Engineering (FINKI) in Skopje, North Macedonia**, where I am deepening my foundation in cybersecurity, cryptography, and privacy.
       </div>
 
-      <aside class="fact-panel reveal">
-        <div class="fact-item"><strong>3.97/4.00</strong><span>GPA · first in class</span></div>
-        <div class="fact-item"><strong>2</strong><span>universities · Istanbul &amp; Skopje</span></div>
-        <div class="fact-item"><strong>2023</strong><span>BSc · Arba Minch University, Ethiopia</span></div>
+            <aside class="fact-panel reveal">
+        <div class="fact-item"><strong>&#127941; 3.97/4.00</strong><span>Gold Medalist &middot; 1st in class</span></div>
+        <div class="fact-item"><strong>3</strong><span>universities &middot; Ethiopia, T&uuml;rkiye, North Macedonia</span></div>
+        <div class="fact-item"><strong>2023</strong><span>BSc &middot; Arba Minch University, Ethiopia</span></div>
       </aside>
     </div>
   </section>
@@ -87,11 +88,23 @@ shell: false
 
   <section class="about-section">
     <header class="section-heading reveal">
-      <p class="section-kicker">Toolkit</p>
+      <p class="section-kicker">Technical knowledge</p>
       <h2 class="section-title">Tools and technologies</h2>
     </header>
     <div class="skill-cloud reveal">
-      <span class="chip">Splunk</span><span class="chip">Sysmon</span><span class="chip">Windows / Active Directory</span><span class="chip">Linux</span><span class="chip">Kali Linux</span><span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">Ollama</span><span class="chip">Networking</span><span class="chip">Salesforce</span>
+      <span class="chip">Python (automation &amp; scripting)</span>
+      <span class="chip">SQL</span>
+      <span class="chip">Linux</span>
+      <span class="chip">Windows / Active Directory</span>
+      <span class="chip">Networking (CCNA certified)</span>
+      <span class="chip">TCP/IP &amp; OSI</span>
+      <span class="chip">Splunk (SIEM)</span>
+      <span class="chip">Sysmon</span>
+      <span class="chip">Bash / PowerShell</span>
+      <span class="chip">Git</span>
+      <span class="chip">Kali Linux</span>
+      <span class="chip">FastAPI</span>
+      <span class="chip">Ollama</span>
     </div>
   </section>
 
