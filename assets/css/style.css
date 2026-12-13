@@ -649,7 +649,7 @@ a.chip:hover {
 }
 
 .research-page-head h1 {
-  font-size: clamp(2rem, 4vw, 2.7rem);
+  font-size: clamp(1.55rem, 2.4vw, 2rem);
 }
 
 .research-page-head p:not(.eyebrow) {
@@ -657,18 +657,28 @@ a.chip:hover {
 }
 
 .research-list {
-  grid-template-columns: minmax(0, 1fr);
-  gap: 1rem;
+  gap: 1.25rem;
 }
 
 .research-card {
   padding: clamp(1rem, 2vw, 1.4rem);
 }
 
+.research-tile {
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+  color: var(--text);
+}
+
+.research-tile:hover {
+  color: var(--text);
+}
+
 .research-card h2 {
   max-width: 72ch;
   margin-bottom: 0.6rem;
-  font-size: clamp(1.05rem, 1.6vw, 1.35rem);
+  font-size: clamp(0.98rem, 1.2vw, 1.12rem);
   line-height: 1.35;
   letter-spacing: -0.02em;
 }
@@ -681,17 +691,29 @@ a.chip:hover {
   font-size: 0.92rem;
 }
 
-.research-details {
-  margin-top: 1rem;
-  padding-top: 0.85rem;
-  border-top: 1px solid var(--border);
+.research-tile p:not(.card-meta) {
+  font-size: 0.9rem;
 }
 
-.research-details summary {
-  color: var(--accent-strong);
-  font-size: 0.9rem;
-  font-weight: 700;
-  cursor: pointer;
+.research-tile .card-link {
+  margin-top: auto;
+  padding-top: 0.4rem;
+  font-size: 0.88rem;
+}
+
+.research-detail-page .research-page-head {
+  max-width: 90ch;
+  margin-bottom: 1.25rem;
+}
+
+.research-detail-page .research-page-head h1 {
+  font-size: clamp(1.05rem, 1.35vw, 1.2rem);
+  line-height: 1.4;
+  letter-spacing: -0.01em;
+}
+
+.research-detail-page .research-proposal {
+  margin-top: 0;
 }
 
 .research-proposal {
