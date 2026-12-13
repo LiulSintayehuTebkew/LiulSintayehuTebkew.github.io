@@ -54,40 +54,6 @@ shell: false
 
   <section class="about-section">
     <header class="section-heading reveal">
-      <p class="section-kicker">Interests</p>
-      <h2 class="section-title">What I’m interested in</h2>
-    </header>
-
-    <div class="grid interest-bento">
-      <article class="bento-card bento-card--wide reveal">
-        <span class="bento-index">01 / SOC</span>
-        <h3>Security Operations</h3>
-        <p>SIEM monitoring, alert triage, incident investigation, and practical threat detection.</p>
-        <ul class="bento-tags"><li>SIEM</li><li>Incident Response</li><li>Threat Detection</li></ul>
-      </article>
-      <article class="bento-card reveal">
-        <span class="bento-index">02 / NETWORK</span>
-        <h3>Network &amp; Infrastructure Security</h3>
-        <p>Windows environments, Active Directory, network fundamentals, and defensive security.</p>
-        <ul class="bento-tags"><li>Windows</li><li>Active Directory</li><li>Networking</li></ul>
-      </article>
-      <article class="bento-card reveal">
-        <span class="bento-index">03 / AI</span>
-        <h3>AI for Cybersecurity</h3>
-        <p>Exploring how AI can assist security analysts with investigation, context, and reporting.</p>
-        <ul class="bento-tags"><li>Python</li><li>LLMs</li><li>Automation</li></ul>
-      </article>
-      <article class="bento-card bento-card--wide reveal">
-        <span class="bento-index">04 / CRYPTOGRAPHY</span>
-        <h3>Cryptography</h3>
-        <p>Post-quantum cryptography, encryption, digital signatures, authentication, data integrity, and secure key exchange.</p>
-        <ul class="bento-tags"><li>Cryptography</li><li>Identity</li><li>Privacy</li></ul>
-      </article>
-    </div>
-  </section>
-
-  <section class="about-section">
-    <header class="section-heading reveal">
       <p class="section-kicker">Technical knowledge</p>
       <h2 class="section-title">Tools and technologies</h2>
     </header>
