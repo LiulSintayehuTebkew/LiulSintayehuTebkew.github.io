@@ -19,6 +19,10 @@ portfolio_categories:
     name: Cybersecurity
     icon: CS
     description: Security projects, labs, monitoring, and investigation write-ups.
+  - slug: research
+    name: Research
+    icon: R
+    description: Current academic research in post-quantum security and memory forensics.
 
 collections:
   tabs:
